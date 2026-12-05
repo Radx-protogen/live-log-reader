@@ -1,0 +1,65 @@
+# Live Log Reader changelog
+
+## 1.5.0 — December 4, 2026
+
+### Added
+
+- Checks for new stable releases before the viewer opens. Settings also has **Check for updates** and **Update source**.
+- A separate update window shows the installed and available versions and offers a verified download.
+- Update downloads are checked against the release asset's SHA-256 and saved as portable executables.
+
+### Changed
+
+- This is the first public GitHub release. The portable executable includes the official update source.
+
+## 1.4.0
+
+### Added
+
+- One persistent tray icon for all reader windows, with a dark, rounded menu listing tucked windows and showing **Show all** and **Hide all** when they apply.
+- Tab right-click actions for closing tabs, moving a tab to a new window, and copying a file path.
+- A hover close button with reserved space next to each tab title.
+
+### Changed
+
+- A tray click restores tucked windows first and preserves their original positions. When all windows are showing, a tray click tucks them all.
+
+## 1.3.0
+
+### Added
+
+- Tabs, File/Edit/View menus, a Settings button, and multi-file opening.
+- Drag a tab out to create a new window or drop it on another reader window to move it. An empty source window closes after its last tab is moved.
+- Opening a file from Explorer can reuse the running reader.
+
+### Changed
+
+- Each open window follows its selected file independently, including in the background. Inactive tabs use no file reads and catch up when selected.
+- Windows stop file reads while tucked into the system tray and catch up when restored.
+
+## 1.2.0
+
+### Added
+
+- Native per-monitor DPI scaling for sharper text and appropriately sized windows and controls.
+- Windows **Open with** and **Default apps** registration for common text formats, including .txt, .log, and .md.
+- Automatic recognition of additional common text encodings, including legacy Windows text and recognizable UTF-16 without a byte-order mark.
+
+### Changed
+
+- The file picker makes it easy to open plain text with any extension or no extension. Markdown is shown as source text.
+
+## 1.1.0
+
+### Added
+
+- The Windows Command Prompt icon for the executable, taskbar, and notification area.
+- Tray restore and persistent settings for starting in the tray and choosing what the window close button does.
+
+## 1.0.0
+
+### Added
+
+- Portable Windows log reader with a black, Command Prompt-style view and automatic read-only refresh.
+- Support for appends, rewrites, truncation, and files replaced during log rotation.
+- Pause on scroll or selection, live-end navigation, history pages, find, and copy.
