@@ -1,5 +1,16 @@
 # Live Log Reader changelog
 
+## 1.6.0 — December 5, 2026
+
+### Added
+
+- Font size in Settings, plus zoom in, zoom out, and reset in View. The chosen size is saved between launches.
+
+### Fixed
+
+- Live updates preserve horizontal scrolling while continuing to follow the bottom vertically.
+- Left-button tab dragging can tear a tab out into a separate window or move it into another reader window.
+
 ## Linux edition for 1.5.0
 
 - Added a portable Linux desktop package with live tabs, separate windows, history, and search. Requires Python 3.8+ with Tkinter.
