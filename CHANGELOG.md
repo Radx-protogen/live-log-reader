@@ -1,5 +1,9 @@
 # Live Log Reader changelog
 
+## Linux edition for 1.5.0
+
+- Added a portable Linux desktop package with live tabs, separate windows, history, and search. Requires Python 3.8+ with Tkinter.
+
 ## 1.5.0 — December 4, 2026
 
 ### Added
