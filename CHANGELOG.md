@@ -1,5 +1,13 @@
 # Live Log Reader changelog
 
+## 1.7.1 — December 7, 2026
+
+- Split Windows Statistics into **Overall** and **Current Session**. Overall saves totals across restarts and Current Session starts fresh each run.
+
+## 1.7.0 — December 7, 2026
+
+- Added a Windows Statistics window with app uptime, watch time, detected updates, view refreshes, estimated character changes, rotations, truncations, scroll events, and file size.
+
 ## 1.6.0 — December 5, 2026
 
 ### Added
