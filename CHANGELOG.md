@@ -1,5 +1,15 @@
 # Live Log Reader changelog
 
+## 1.7.3 — December 9, 2026
+
+- Shows a warning beside the Windows tabs when an older reader is running, with its version in the tooltip.
+- Shows the running build number in the bottom-right of every Windows reader window.
+- Applies dark Windows styling to the horizontal and vertical log scrollbars where supported.
+
+## 1.7.2 — December 9, 2026
+
+- Enables dragging an open log tab into a reader window running a different app version. The original tab closes after the destination acknowledges the transfer.
+
 ## 1.7.1 — December 7, 2026
 
 - Split Windows Statistics into **Overall** and **Current Session**. Overall saves totals across restarts and Current Session starts fresh each run.
