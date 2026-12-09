@@ -1,5 +1,10 @@
 # Live Log Reader changelog
 
+## 1.7.4 — December 9, 2026
+
+- A green **↓ Update** button appears beside the tabs when a verified Windows update is available. One click verifies the download, replaces the current executable in place, and restarts the reader. Settings and overall statistics carry over.
+- Fixes HTTPS update checks for standalone Windows builds.
+
 ## 1.7.3 — December 9, 2026
 
 - Shows a warning beside the Windows tabs when an older reader is running, with its version in the tooltip.
