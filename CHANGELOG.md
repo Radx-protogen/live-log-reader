@@ -1,5 +1,10 @@
 # Live Log Reader changelog
 
+## 2.0.1 — December 9, 2026
+
+- Checks for updates every hour while the Windows reader is open, including in the tray. A verified release enables the green update button.
+- Automatically recognizes more common log-level abbreviations with the default rules, accepts timestamps with time-zone offsets, and prioritizes recent log lines when applying colors.
+
 ## 2.0.0 — December 9, 2026
 
 - Adds customizable log colors, timestamp highlighting, smart highlighting for selected text, and three independent mark colors per tab.
