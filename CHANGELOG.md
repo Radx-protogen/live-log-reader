@@ -1,5 +1,18 @@
 # Live Log Reader changelog
 
+## 2.2.0 — December 9, 2026
+
+- Adds regular-expression search and replace, whole-word and case filters, match results, folder search, and replace across open editable documents.
+- Adds Save All, recent files, printing, document-format conversion, and common selection and line operations.
+- Adds named sessions, periodic recovery for unsaved drafts, a folder workspace browser, pinned tabs, bookmarks, and line numbers.
+
+## 2.1.0 — December 9, 2026
+
+- Adds writable document tabs with Save, Save As, undo, redo, clipboard commands, replace-all, and go to line.
+- Opens logs in read-only live mode. The pencil button switches to yellow Editing mode. Saves check whether another program changed the original file.
+- Adds Settings → Live logs → Search for running logs, with a custom folder option.
+- Shows cumulative and current-session totals for all logs, with individual log statistics available after their tabs close.
+
 ## 2.0.1 — December 9, 2026
 
 - Checks for updates every hour while the Windows reader is open, including in the tray. A verified release enables the green update button.
