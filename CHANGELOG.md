@@ -1,5 +1,11 @@
 # Live Log Reader changelog
 
+## 2.0.0 — December 9, 2026
+
+- Adds customizable log colors, timestamp highlighting, smart highlighting for selected text, and three independent mark colors per tab.
+- Resumes live follow when scrolling back to the bottom after a scroll pause. Manual pauses and history pages remain under user control.
+- Adds word wrap, reverse search, and a tab command to open a second view of the same file in a new window.
+
 ## 1.7.4 — December 9, 2026
 
 - A green **↓ Update** button appears beside the tabs when a verified Windows update is available. One click verifies the download, replaces the current executable in place, and restarts the reader. Settings and overall statistics carry over.
