@@ -1,5 +1,10 @@
 # Live Log Reader changelog
 
+## 2.3.3 — December 12, 2026
+
+- Keeps the reader window reachable on a connected screen and validates saved tray positions before restoring them.
+- Includes tray restoration and responsiveness improvements.
+
 ## 2.3.0 — December 12, 2026
 
 - Searches more Windows app folders for actively written logs. Adds a longer scan, cancellation, and detection of rotated logs and sampled same-size rewrites.
