@@ -1,5 +1,10 @@
 # Live Log Reader changelog
 
+## 2.3.0 — December 12, 2026
+
+- Searches more Windows app folders for actively written logs. Adds a longer scan, cancellation, and detection of rotated logs and sampled same-size rewrites.
+- Adds resizable live-log results with adjustable App name and Folder path columns.
+
 ## 2.2.0 — December 9, 2026
 
 - Adds regular-expression search and replace, whole-word and case filters, match results, folder search, and replace across open editable documents.
